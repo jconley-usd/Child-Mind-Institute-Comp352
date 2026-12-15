@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(jq '[.cells[] | {cell_type: .cell_type, source: \\(.source | join\\(\"\"\\)\\)}]' \"/Users/danielmatlock/Documents/Teaching/USD/COMP 352/Final Project Example/Daniel_Matlock_Final_Project_Housing_Prices.ipynb\")",
+      "Read(//tmp/**)"
+    ]
+  }
+}
